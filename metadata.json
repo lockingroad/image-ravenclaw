@@ -1,0 +1,6 @@
+{
+  "name": "Image Studio",
+  "description": "Extensible on-device ONNX image studio featuring offline background cutout, neural text boundary editing, and Compose Multiplatform architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
